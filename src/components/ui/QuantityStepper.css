@@ -1,0 +1,16 @@
+.stepper { display: inline-flex; align-items: center; gap: var(--space-1); }
+.stepper__input {
+  width: 3.25rem;
+  height: 36px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+}
+.stepper__input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+.stepper--md .icon-btn { width: 40px; height: 40px; }
+.stepper--md .stepper__input { height: 40px; }

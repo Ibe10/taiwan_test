@@ -1,0 +1,26 @@
+.search-input {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+.search-input__icon {
+  position: absolute;
+  left: var(--space-3);
+  color: var(--color-text-muted);
+  pointer-events: none;
+}
+.search-input input {
+  width: 100%;
+  min-height: var(--touch);
+  padding: 0 calc(var(--touch) + var(--space-1)) 0 calc(var(--space-3) * 2 + 20px);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-size: 1rem; /* ≥16px stops iOS zooming in on focus */
+}
+.search-input input::-webkit-search-cancel-button { display: none; }
+.search-input input:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 1px; }
+.search-input__clear { position: absolute; right: var(--space-1); color: var(--color-text-muted); border-radius: 999px; }
